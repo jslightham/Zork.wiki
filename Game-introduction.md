@@ -1,0 +1,1 @@
+Zork is a text based game released in 1980. The game we have created, Escape Casa Loma, shares similar characteristics to an escape room. You walk around while trying to find items you need and you have to solve riddles to get to the next floor. 
