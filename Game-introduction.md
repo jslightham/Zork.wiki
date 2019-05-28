@@ -4,7 +4,7 @@ Zork is one of the earliest interactive fiction computer games and was released 
 
 **Setting**
 
-_Escape Casa Loma_ is set in Sir Pellatt's home, Casa Loma. At the break of day, the player wakes up in the Circle Room and is instructed to navigate through a maze of rooms, collecting items for escape and staying alive. Some rooms contain randomly spawned enemies, so it is crucial to obtain items for defence. Several clues left in certain rooms suggest that there are other characters roaming the house. 
+_Escape Casa Loma_ is set in Sir Henry Pellatt's home, Casa Loma. At the break of day, the player wakes up in a mysterious circular room and is instructed to navigate through a maze of rooms, collecting items for escape and staying alive. Some rooms contain randomly spawned enemies, so it is crucial to obtain items for defence. Several clues left in certain rooms suggest that there are other characters roaming the house. 
 
 **Plot**
 
