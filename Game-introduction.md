@@ -8,5 +8,5 @@ _Escape Casa Loma_ is set in Sir Henry Pellatt's home, Casa Loma. At the break o
 
 **Plot**
 
-The game takes place in 1927, although the date is not notable during gameplay. The player steps into the role of a "prisoner" and must escape before Sir Pellatt discovers their intentions. The player must make their way through the 3 different floors of the castle by unlocking doors and solving riddles.
+The game takes place in 1927, although the date is not very important during gameplay - it mostly informed the descriptions of the rooms of the castle. The player steps into the role of a "prisoner" and must escape before Sir Pellatt discovers their intentions. The player must make their way through the 3 different floors of the castle by unlocking doors and solving riddles.
 
