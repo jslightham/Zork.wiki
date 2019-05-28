@@ -1,5 +1,3 @@
-# Introduction
-
 Zork is one of the earliest interactive fiction computer games and was released in 1980. The text-based game we created, called _Escape Casa Loma_, follows the same coding style as Zork and shares similar characteristics to an escape room. The objective of the game is to escape Casa Loma before Sir Henry Mill Pellatt finds you. 
 
 # Setting
