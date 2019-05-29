@@ -21,5 +21,5 @@ The wooden shaft on the battering ram which is placed on top of the base. It is 
 ### Point: 
 The final component on the battering ram that is used to complete the whole contraption. Once you find it, you will be able to break through the second last door into the final room.
 
-### Sword
+### Sword:
 On the final floor you can find a weapon that can help you defend yourself against your captor Sir Henry Pellatt. You can carry this item along with the other necessary items on the 3rd floor to be able to defend yourself from any surprise attack.
