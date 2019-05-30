@@ -1,4 +1,5 @@
 Format: CommandWord (argument)
+Most commands also have many synonyms that will work in place of the command word, and commands are not case sensitive. 
 # Unlock (direction), Open (direction)
 If the player has a lockpick, or key in their inventory this will unlock the door, and allow them to proceed into the next room.
 # Look
@@ -22,4 +23,3 @@ Display available commands.
 # Quit
 Leave the game. Warning: all progress will be lost!
 
-Most commands also have many synonyms that will work in place of the command word, and commands are not case sensitive. 
