@@ -1,1 +1,2 @@
-Scope
+# Scope
+In scope testing for _Escape Casa Loma_ included testing whether the game has the desired gameplay and functions as well as making sure the game works as intended without crashing. It also included looking for any potential issues or bugs. 
