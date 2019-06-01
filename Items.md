@@ -4,15 +4,15 @@ Here is a full list of all items in _Escape Casa Loma_
 ### Lockpick: 
 The first item you find is the lockpick. It is always located on the third floor and is in the room you start in. It is one of the necessary items you need to make it to the second floor. It has a health of one so it breaks as soon as you use it.
 
-### Shaving Cream:
-An item that can be used in combat to temporarily blind an enemy, single time use. Each turn in combat, the enemy has a 40% chance of becoming unblinded. 
-
 # 2nd floor:
 ### Key: 
 One of the three necessary items to make it to the final floor in Casa Loma. You need to find the key to get through the final door before you can access the staircase to the final floor. This item will be randomized among the rooms in the second floor every time you start a new game.
 
 ### Crowbar: 
 The second out of the three necessary items for escaping the second floor. The crowbar is the other physical object that gets you through the final door and it will also be randomized among the second floor rooms.
+
+### Shaving Cream:
+An item that can be used in combat to temporarily blind an enemy, single time use. Each turn in combat, the enemy has a 40% chance of becoming unblinded. 
 
 # 1st floor:
 ### Base: 
