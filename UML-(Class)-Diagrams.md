@@ -1,1 +1,3 @@
-Here is where the Class Diagrams are going to go
+![](https://github.com/jslightham/Zork/blob/master/ZorkUML1.jpg)
+![](https://github.com/jslightham/Zork/blob/master/ZorkUML.jpg)
+
