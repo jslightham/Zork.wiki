@@ -1,6 +1,6 @@
 Format: CommandWord (argument)
 
-Most commands also have many synonyms that will work in place of the command word, and commands are not case sensitive. 
+Most commands also have many synonyms that will work in place of the command word, commands are not case sensitive, and the order in which the words are typed in does not matter. 
 # Unlock (direction), Open (direction)
 If the player has a lockpick, or key in their inventory this will unlock the door, and allow them to proceed into the next room.
 # Look
@@ -23,4 +23,11 @@ If not locked, boarded, or restricted by a riddle, advance to the next room in t
 Display available commands.
 # Quit
 Leave the game. Warning: all progress will be lost!
-
+# Jump
+Good Job!
+# Die
+If you insist... Poof! You're gone. You're out of the castle now, but now a new, grand new adventure begins...
+# Scream
+Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahhhhhhhhhhhhhhhhhhhhh!
+# Craft (Item)
+If the item specified is craftable, and the player has all the required items to make it, remove the materials from the player's inventory and add the specified item.
