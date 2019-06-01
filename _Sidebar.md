@@ -1,7 +1,7 @@
 # _Escape Casa Loma Wiki_
 [Home](https://github.com/jslightham/Zork/wiki)
 
-**[Introduction](https://github.com/jslightham/Zork/wiki/Introduction)**
+## [Introduction](https://github.com/jslightham/Zork/wiki/Introduction)
 
 [Commands](https://github.com/jslightham/Zork/wiki/Commands)
 
