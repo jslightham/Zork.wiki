@@ -37,5 +37,14 @@ Currently, there are two items that can be crafted: The Battering Ram (Base, Cyl
 ### Use (Item)
 If the item can be used (Bandages), the item will be removed from the player's inventory and will apply their use to the game. Currently the only item that can be used are bandages to stop bleeding. 
 
+### Exercise
+Time to break out those High-Knees and Burpees from that one free-trial HIIT class you tried at your community centre!
+
+### Give cookies
+There aren't any cookies in Casa Loma. I guess Rattenbury's mentor group won't be getting their Mentor Kindness gift again...
+
+### Play
+Probably not the best time to play right now...
+
 # About the Parser
 The parser that was created for _Escape Casa Loma_ can understand a phrase of any amount of words in any order, with many different synonyms of specific command words. To do this, the input line is first broken into tokens which then gets put into a String ArrayList. The ArrayList is then iterated through, index by index to replace any synonyms. The synonyms are stored in a Hashmap with the key as the synonym and the value as the desired word. The word is then run through multiple if statements to determine what type of word it is (verb, direction, item, enemy, riddler, unimportant) and sets a String to its value if it falls into one of those categories, if it is an unknown word it is added to an ArrayList of other words. Once the entire ArrayList is iterated through, a new command object is created with the strings that were set while iterating through the ArrayList which is returned by the parser. 
