@@ -34,3 +34,5 @@ Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahhhhhhhhhhhhhhhhhhhhh!
 If the item specified is craftable, and the player has all the required items to make it, remove the materials from the player's inventory and add the specified item.
 
 # Parser
+The parser that is in this game of Zork, can understand a phrase of any amount of words, in any order, and with many different synonyms of words. 
+To do this, the input line is first broken into tokens which then gets put into a string ArrayList. The ArrayList is then iterated through, index by index to replace any synonyms, that are stored in a hashmap with the key as the synonym and the value as the desired word. This word is then run through multiple if statements to determine what type of word it is (verb, direction, item, enemy, riddler, unknown), and sets a string to its value if it falls into one of those categories, if it is an unknown word it is added to an ArrayList of other words. Once the entire ArrayList is iterated through, a new command object is created with the strings that were set while iterating through the ArrayList, which is returned by the parser. 
