@@ -30,5 +30,12 @@ The final component on the battering ram that is used to complete the whole cont
 ### Sword:
 On the final floor, you can find a weapon that can help you defend yourself against your captor Sir Henry Pellatt. You can carry this item along with the other necessary items on the 3rd floor to be able to defend yourself from any surprise attack.
 
-# Food
+# General
+### Food:
 Food items can be found among all the floors. They include butter, cheese, chips, chocolate, garlic, granola bars, milk, warm bread, and yogurt. Each food item is consumable and provides the player with 25 health once consumed. However, a limit of 100hp cannot be exceeded. 
+
+### Bandage:
+Can be found all around the map, or crafted with robes. If a player is bleeding from combat (caused by getting hit from a critical hit), this will stop bleeding and the player will no longer lose 2 health each turn. 
+
+### Robes:
+Can be found throughout the map in closets, and can be used to craft bandages. 
