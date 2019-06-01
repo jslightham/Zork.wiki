@@ -15,6 +15,6 @@
 
 **[Lessons Learnt](https://github.com/jslightham/Zork/wiki/Lessons-Learnt)**
 
-## **[Testing Plan](https://github.com/jslightham/Zork/wiki/Testing-Plan)**
+**[Testing Plan](https://github.com/jslightham/Zork/wiki/Testing-Plan)**
 
-## **[UML Diagrams](https://github.com/jslightham/Zork/wiki/UML-(Class)-Diagrams)**
+**[UML Diagrams](https://github.com/jslightham/Zork/wiki/UML-(Class)-Diagrams)**
