@@ -13,8 +13,6 @@
 
 ### **[Known Bugs or Problems](https://github.com/jslightham/Zork/wiki/Known-Bugs-or-Problems)**
 
-### **[Lessons Learnt](https://github.com/jslightham/Zork/wiki/Lessons-Learnt)**
-
 ### **[Testing Plan](https://github.com/jslightham/Zork/wiki/Testing-Plan)**
 
 ### **[UML Diagrams](https://github.com/jslightham/Zork/wiki/UML-(Class)-Diagrams)**
