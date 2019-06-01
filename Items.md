@@ -12,7 +12,7 @@ One of the three necessary items to make it to the final floor, and out the fina
 The second out of the three necessary items for escaping the second floor. The crowbar is the other physical object that gets you through the final door to the first floor and is dropped after beating Lady Pellatt in combat.
 
 ### Shaving Cream:
-An item that can be used in combat to temporarily blind an enemy, single time use. Each turn in combat, the enemy has a 40% chance of becoming unblinded. 
+An item that can be used in combat to temporarily blind an enemy, single time use. Each turn in combat, the enemy has a 40% chance of becoming unblinded. Tip: Save this for combat with DesLauriers the dog as he does the most damage of all enemies.
 
 ### Sword:
 On the final floor, you can find a weapon that can help you defend yourself against your captor Sir Henry Pellatt. You can carry this item along with the other necessary items on the 3rd floor to be able to defend yourself from any surprise attack.
