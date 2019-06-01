@@ -32,6 +32,7 @@ If you insist... Poof! You're gone. You're out of the castle now, but now a new,
 Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahhhhhhhhhhhhhhhhhhhhh!
 ### Craft (Item)
 If the item specified is craftable, and the player has all the required items to make it, remove the materials from the player's inventory and add the specified item.
+Currently, there are two items that can be crafted: The Battering Ram (Base, Cylinder, Point) and Bandages (Robes). 
 
 ### Use (Item)
 If the item can be used (Bandages), the item will be removed from the player's inventory and will apply their use to the game. Currently the only item that can be used are bandages to stop bleeding. 
