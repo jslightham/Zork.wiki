@@ -33,5 +33,5 @@ Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahhhhhhhhhhhhhhhhhhhhh!
 ### Craft (Item)
 If the item specified is craftable, and the player has all the required items to make it, remove the materials from the player's inventory and add the specified item.
 
-# Parser
+# About the Parser
 The parser that was created for _Escape Casa Loma_ can understand a phrase of any amount of words in any order, with many different synonyms of specific command words. To do this, the input line is first broken into tokens which then gets put into a String ArrayList. The ArrayList is then iterated through, index by index to replace any synonyms. The synonyms are stored in a Hashmap with the key as the synonym and the value as the desired word. The word is then run through multiple if statements to determine what type of word it is (verb, direction, item, enemy, riddler, unimportant) and sets a String to its value if it falls into one of those categories, if it is an unknown word it is added to an ArrayList of other words. Once the entire ArrayList is iterated through, a new command object is created with the strings that were set while iterating through the ArrayList which is returned by the parser. 
